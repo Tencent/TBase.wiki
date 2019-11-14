@@ -405,10 +405,10 @@ TBase采用分布式集群架构（如下图）， 该架构分布式为无共�
 	Running: datanode master dn002
 	Not running: datanode slave dn002
 	```	
-	一般的如果配置的不是强同步模式，gtm salve，dn slave的故障不会影响的访问。
+	一般的如果配置的不是强同步模式，gtm salve，dn slave的故障不会影响访问。
 	
 - **集群访问**	
-	访问TBase集群基本上和访问单机的PostgreSQL基本上无差别，我们可以通过任意一个CN访问数据库集群：例如通过连接CN节点select pgxc\_node表即可查看集群的拓扑结构（当前的配置下备机不会展示在pgxc\_node中），在Linux命令行下通过psql访问的具体示例如下
+	访问TBase集群和访问单机的PostgreSQL基本上无差别，我们可以通过任意一个CN访问数据库集群：例如通过连接CN节点select pgxc\_node表即可查看集群的拓扑结构（当前的配置下备机不会展示在pgxc\_node中），在Linux命令行下通过psql访问的具体示例如下
 	
 	```sql
 	[tbase@TENCENT64 ~/pgxc_ctl]$ psql -h 10.215.147.158 -p 30004 -d postgres -U tbase
