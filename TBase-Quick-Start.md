@@ -3,7 +3,7 @@ TBase是一个提供写可靠性，多主节点数据同步的关系数据库集
 
 TBase采用分布式集群架构（如下图）， 该架构分布式为无共享(share nothing)模式，节点之间相应独立，各自处理自己的数据，处理后的结果可能向上层汇总或在节点间流转，各处理单元之间通过网络协议进行通信，并行处理和扩展能力更好，这也意味着只需要简单的x86服务器就可以部署TBase数据库集群
 
-![TBase架构图](TBase demo.jpg)
+![TBase架构图](images/TBase_demo.jpg)
 
 下面简单解读一下TBase的三大模块
 
@@ -77,7 +77,7 @@ TBase采用分布式集群架构（如下图）， 该架构分布式为无共�
 	DN2 slave|10.215.147.158|/data/tbase/data/dn002
 	
 	示意图
-	![TBase部署示意图](node_ip.png)
+	![TBase部署示意图](images/node_ip.png)
 	
 	- **机器间的ssh互信配置**
 	
