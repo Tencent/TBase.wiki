@@ -158,7 +158,7 @@ TBase采用分布式集群架构（如下图）， 该架构分布式为无共�
 	
 	include_if_exists = '/data/tbase/global/global_tbase.conf'
 	
-	wal_level = replication 
+	wal_level = replica
 	wal_keep_segments = 256 
 	max_wal_senders = 4
 	archive_mode = on 
@@ -220,7 +220,7 @@ TBase采用分布式集群架构（如下图）， 该架构分布式为无共�
 	
 	datanodeSlave=y
 	datanodeSlaveServers=(10.240.138.159 10.215.147.158)
-	datanodeSlavePorts=(50004 540004)
+	datanodeSlavePorts=(50004 54004)
 	datanodeSlavePoolerPorts=(51110 51110)
 	datanodeSlaveSync=n
 	datanodeSlaveDirs=($dn1SlvDir $dn2SlvDir)
@@ -234,7 +234,7 @@ TBase采用分布式集群架构（如下图）， 该架构分布式为无共�
 	
 	include_if_exists = '/data/tbase/global/global_tbase.conf'
 	listen_addresses = '*' 
-	wal_level = replication 
+	wal_level = replica 
 	wal_keep_segments = 256 
 	max_wal_senders = 4
 	archive_mode = on 
