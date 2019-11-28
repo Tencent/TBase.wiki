@@ -1,4 +1,4 @@
-TBase兼容所有支持Postgres协议的客户端连接，这里将详细介绍JAVA、C语音、shell语言、Python、PHP、Golang 这6种最常用的开发语言连接TBase的使用方法。
+TBase兼容所有支持Postgres协议的客户端连接，这里将详细介绍JAVA、C语音、shell语言、Python、PHP、Golang 这6种最常用的开发语言连接TBase的操作方法。
 
 ## 1、JAVA开发  
 ### 1.1、创建数据表  
