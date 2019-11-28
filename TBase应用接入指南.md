@@ -1,5 +1,6 @@
-##1、JAVA开发  
-###1.1、创建数据表  
+
+## 1、JAVA开发  
+### 1.1、创建数据表  
 
 ```
 import java.sql.Connection;
@@ -36,7 +37,7 @@ public class createtable {
 
 
 
-###1.2、使用普通协议插入数据  
+### 1.2、使用普通协议插入数据  
 ```
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -71,7 +72,7 @@ public class insert {
    }
 }
 ```
-###1.3、使用扩展协议插入数据  
+### 1.3、使用扩展协议插入数据  
 ```
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -113,7 +114,7 @@ public class insert_prepared {
    }
 }
 ```
-###1.4、copy from 加载文件到表  
+### 1.4、copy from 加载文件到表  
 ```
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -146,7 +147,7 @@ public class copyfrom {
      }
 }
 ```
-###1.5、copy to 导出数据到文件  
+### 1.5、copy to 导出数据到文件  
 ```
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -184,8 +185,8 @@ public class copyto {
 https://jdbc.postgresql.org/download.html
 ```
 
-##2、C程序开发  
-###2.1、连接数据库  
+## 2、C程序开发  
+### 2.1、连接数据库  
 ```
 #include <stdio.h>  
 #include <stdlib.h>  
@@ -229,7 +230,7 @@ gcc -o conn conn.o -L /usr/local/install/tbase_pgxz/lib/ -lpq
 连接数据库成功！ 
 ```   
  
-###2.2、建立数据表
+### 2.2、建立数据表
 ```
 #include <stdio.h>
 #include <stdlib.h>
@@ -277,7 +278,7 @@ gcc -o createtable createtable.o -L /usr/local/install/tbase_pgxz/lib/ -lpq
 ```  
 
 
-###2.3、插入数据
+### 2.3、插入数据
 ```
 #include <stdio.h>
 #include <stdlib.h>
@@ -323,7 +324,7 @@ gcc -o insert insert.o -L /usr/local/install/tbase_pgxz/lib/ -lpq
 ```  
   
 
-###2.4、查询数据
+### 2.4、查询数据
 ```
 #include <stdio.h>
 #include <stdlib.h>
@@ -387,7 +388,7 @@ id      nickname
 
 ```
 
-###2.5、流数据COPY入表
+### 2.5、流数据COPY入表
 ```
 #include <string.h>
 #include <stdio.h>
@@ -453,7 +454,7 @@ copy数据成功！
 
 
 
-###3、shell脚本开发
+### 3、shell脚本开发
 ```
 #!/bin/sh
  
@@ -487,8 +488,8 @@ do
 done
 ```
 
-##4、python程序开发
-###4.1、安装psycopg2模块
+## 4、python程序开发  
+### 4.1、安装psycopg2模块
 ```
 [root@VM_0_29_centos ~]# yum install python-psycopg2
 ```  
@@ -514,7 +515,7 @@ except psycopg2.Error,msg:
 ```
 
 
-###4.3、创建数据表
+### 4.3、创建数据表
 ```
 #coding=utf-8
 #!/usr/bin/python
@@ -544,7 +545,7 @@ except psycopg2.Error,msg:
 连接数据库成功
 建立数据表成功
 ```
-###4.4、插入数据
+### 4.4、插入数据
 ```
 #coding=utf-8
 #!/usr/bin/python
@@ -571,7 +572,7 @@ except psycopg2.Error,msg:
 插入数据成功  
 ```
 
-###4.5、查询数据
+### 4.5、查询数据
 ```
 #coding=utf-8
 #!/usr/bin/python
@@ -606,7 +607,7 @@ ID =  3
 NICKNAME =  pg
 ```  
  
-###4.6、copy from 加载文件到表
+### 4.6、copy from 加载文件到表
 ```
 #coding=utf-8
 #!/usr/bin/python
@@ -634,8 +635,8 @@ except psycopg2.Error,msg:
 导入数据成功
 ``` 
 
-##5、PHP程序开发
-###5.1、连接数据库
+## 5、PHP程序开发
+### 5.1、连接数据库
 ```
 <?php     
 $host="172.16.0.29";
@@ -665,7 +666,7 @@ pg_close($conn);
 连接数据库成功
 ```  
 
-###5.2、创建数据表
+### 5.2、创建数据表
 ```
 <?php     
 $host="172.16.0.29";
@@ -707,7 +708,7 @@ pg_close($conn);
 创建数据表成功
 ```
 
-###5.3、插入数据
+### 5.3、插入数据
 ```
 <?php     
 $host="172.16.0.29";
@@ -751,7 +752,7 @@ pg_close($conn);
 插入数据成功
 ```
 
-###5.4、查询数据
+### 5.4、查询数据
 ```
 <?php     
 $host="172.16.0.29";
@@ -808,7 +809,7 @@ id：2
 nickname：pgxz
 ```  
 
-###5.5、流数据copy 入表
+### 5.5、流数据copy 入表
 ```
 <?php 
  
@@ -851,7 +852,7 @@ curl http://127.0.0.1/dbsta/cron/php_copy_from.php
 copy成功
 ```  
 
-###5.6、copy to导出数据到一个数组中
+### 5.6、copy to导出数据到一个数组中
 ```
 <?php 
  
@@ -897,8 +898,8 @@ Array
 )
 ```  
 
-##6、golang程序开发
-###6.1、连接数据库
+## 6、golang程序开发  
+### 6.1、连接数据库  
 ```
 package main
  
@@ -982,7 +983,7 @@ func db_connect() (conn *pgx.Conn, err error) {
 详细信息： 连接数据库成功
 ```  
 
-###6.2、创建数据表
+### 6.2、创建数据表  
 ```
 package main
  
@@ -1070,7 +1071,7 @@ func db_connect() (conn *pgx.Conn, err error) {
 详细信息： 创建数据表成功
 ```  
 
-###6.3、插入数据
+### 6.3、插入数据
 ```
 package main
  
@@ -1204,7 +1205,7 @@ func db_connect() (conn *pgx.Conn, err error) {
 详细信息： 插入数据成功
 ```  
 
-###6.4、查询数据
+### 6.4、查询数据
 ```
 package main
  
@@ -1357,7 +1358,7 @@ func db_connect() (conn *pgx.Conn, err error) {
 详细信息： id：1 nickname：tbase
 ```  
 
-###6.5、流数据copy from入表 
+### 6.5、流数据copy from入表 
 ```
 package main
  
@@ -1458,7 +1459,7 @@ func db_connect() (conn *pgx.Conn, err error) {
 详细信息： Copy 记录成功
 ```
 
-###6.6、golang相关资源包
+### 6.6、golang相关资源包
 需要git的资源包:  
 https://github.com/jackc/pgx  
 https://github.com/pkg/errors  
