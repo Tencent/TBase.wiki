@@ -1,3 +1,5 @@
+上一篇:TBase Quick Start介绍TBase的架构，源码的编译安装，集群运行状态、启动停止等。本篇将介绍应用程序如何连接TBase数据库进行建库、建表、数据导入、查询等操作。
+
 TBase兼容所有支持Postgres协议的客户端连接，这里将详细介绍JAVA、C语音、shell语言、Python、PHP、Golang 这6种最常用的开发语言连接TBase的操作方法。
 
 ## 1、JAVA开发  
