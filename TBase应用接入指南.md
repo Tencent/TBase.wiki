@@ -494,7 +494,7 @@ done
 [root@VM_0_29_centos ~]# yum install python-psycopg2
 ```  
 
-###4.2、连接数据库
+### 4.2、连接数据库
 ```
 #coding=utf-8
 #!/usr/bin/python
