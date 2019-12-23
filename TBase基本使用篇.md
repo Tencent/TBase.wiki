@@ -250,10 +250,10 @@ postgres=# explain UPDATE t1_update_pkey SET f2='tbase' where f1=1;
                                     QUERY PLAN
 ----------------------------------------------------------------------------------  
 Remote Fast Query Execution  (cost=0.00..0.00 rows=0 width=0)    
-  Node/s: dn001    
-  ->  Update on t1_update_pkey  (cost=0.15..4.17 rows=1 width=154)          
-  	->  Index Scan using t1_update_pkey_pkey on t1_update_pkey  (cost=0.15..4.17 rows=1 width=154)                
-  		Index Cond: (f1 = 1) 
+        Node/s: dn001    
+        ->  Update on t1_update_pkey  (cost=0.15..4.17 rows=1 width=154)          
+  	    ->  Index Scan using t1_update_pkey_pkey on t1_update_pkey  (cost=0.15..4.17 rows=1 width=154)                
+  		    Index Cond: (f1 = 1) 
 
 ```
 性能最优，扩展性好
@@ -283,7 +283,7 @@ partition by range (f2) begin (timestamp without time zone '2019-01-01 0:0:0') s
 postgres=# explain update t1_pt_update set f3='tbase' where f1=1 and f2>'2019-01-01' and f2<'2019-02-01';                                                                                										QUERY PLAN
 -----------------------------------------------------------------------------------
 Remote Fast Query Execution  (cost=0.00..0.00 rows=0 width=0)    
-Node/s: dn001    
+        Node/s: dn001    
 	->  Update on t1_pt_update_part_0  (cost=0.15..4.17 rows=1 width=80)          
 		->  Index Scan using t1_pt_update_pkey_part_0 on t1_pt_update_part_0  (cost=0.15..4.17 rows=1 width=80)                
 			Index Cond: (f1 = 1)                
@@ -314,13 +314,13 @@ Remote Fast Query Execution  (cost=0.00..0.00 rows=0 width=0)
 ```
 create table public.t1_update_join1 
 (
-  f1 int not null,f2 varchar(20) not null default 'tbase',primary key(f1) 
+    f1 int not null,f2 varchar(20) not null default 'tbase',primary key(f1) 
 )
 distribute by shard(f1) to group default_group;
 
 create table public.t1_update_join2 
 ( 
-	f1 int not null,f2 varchar(20) not null default 'tbase',primary key(f1) 
+    f1 int not null,f2 varchar(20) not null default 'tbase',primary key(f1) 
 ) 
 distribute by shard(f1) to group default_group; 
 
@@ -334,7 +334,7 @@ update t1_update_join1 set f2='pg' from t1_update_join2 where t1_update_join1.f1
 ```
 create table public.t1_update_pkey 
 ( 
-	f1 int not null,f2 varchar(20) not null default 'tbase', primary key(f1) 
+    f1 int not null,f2 varchar(20) not null default 'tbase', primary key(f1) 
 ) distribute by shard(f1) to group default_group;   
 
 postgres=# update t1_update_pkey set f1=2 where f1=1;  
@@ -357,7 +357,7 @@ http://www.postgres.cn/docs/10/sql-update.html
 ```
 create table public.t1_delete_return 
 ( 
-  f1 int not null,f2 varchar(20) not null default 'tbase',primary key(f1) 
+    f1 int not null,f2 varchar(20) not null default 'tbase',primary key(f1) 
 ) 
 distribute by shard(f1) to group default_group;    
 
@@ -387,7 +387,7 @@ http://www.postgres.cn/docs/10/sql-delete.html
 ```
 create table public.t1_select 
 ( 
-  f1 int not null,f2 varchar(20) not null default 'tbase',f3 varchar(32), primary key(f1) 
+    f1 int not null,f2 varchar(20) not null default 'tbase',f3 varchar(32), primary key(f1) 
 ) 
 distribute by shard(f1) to group default_group;   
 
