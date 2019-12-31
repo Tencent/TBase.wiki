@@ -8,4 +8,6 @@ TBase is an enterprise-level distributed HTAP database. Through a single databas
 
 [应用接入指南](https://github.com/Tencent/TBase/wiki/TBase应用接入指南)  
 
-[基本使用篇](https://github.com/Tencent/TBase/wiki/TBase基本使用篇)  
+[基本使用篇](https://github.com/Tencent/TBase/wiki/TBase基本使用篇) 
+
+[高级使用篇](https://github.com/Tencent/TBase/wiki/TBase高级使用篇)
