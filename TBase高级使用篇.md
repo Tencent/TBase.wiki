@@ -568,7 +568,7 @@ postgres=# select * from t_jsonb;
 
 ```
 jsonb_set(target jsonb, path text[], new_value jsonb, [create_missing boolean]) 
-```TBase高级使用篇.md
+```
 
 说明：target指要更新的数据源，path指路径，new_value指更新后的键值，create_missing值为true表示如果键不存在则添加，create_missing值为false表示如果键不存在则不添加。
 
