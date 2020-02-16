@@ -4,12 +4,6 @@ TBase is an enterprise-level distributed HTAP database. Through a single databas
 
 ![TBase官方技术交流群](images/QR_code.jpeg)
 
-[Quick-Start](https://github.com/Tencent/TBase/wiki/TBase-Quick-Start)  
+[TBase_Quick_Start](https://github.com/Tencent/TBase/wiki/TBase_Quick_Start.EN)  
 
-[应用接入指南](https://github.com/Tencent/TBase/wiki/TBase应用接入指南)  
-
-[基本使用篇](https://github.com/Tencent/TBase/wiki/TBase基本使用篇) 
-
-[高级使用篇](https://github.com/Tencent/TBase/wiki/TBase高级使用篇)
-
-[组件安装及管理](https://github.com/Tencent/TBase/wiki/TBase组件安装及管理)
+[TBase_Use_Articles](https://github.com/Tencent/TBase/wiki/TBase_Use_Articles.EN)  
