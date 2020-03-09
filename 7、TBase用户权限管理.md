@@ -381,3 +381,6 @@ Type "help" for help.
 postgres=# revoke ALL ON ALL TABLES IN SCHEMA  mysch  FROM user1;       
 REVOKE
 ```
+
+# 结语 
+TBase是腾讯TEG数据库工作组三大产品之一，是在开源的PostgreSQL基础上研发的企业级分布式HTAP数据库管理系统。通过单一数据库集群同时为客户提供高一致性的分布式数据库服务和高性能的数据仓库服务，形成一套融合完整的企业级解决方案。大家在数据库领域遇到相关问题时，欢迎随时留言我们。
