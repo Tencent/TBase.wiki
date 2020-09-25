@@ -144,7 +144,6 @@ Next, let's show how to build a TBase cluster environment from the source code
 	
 	#---- Coordinators -------
 	coordMasterDir=/data/TBase/data/coord
-	coordMasterDir=/data/TBase/data/coord
 	coordArchLogDir=/data/TBase/data/coord_archlog
 	
 	coordNames=(cn001 cn002 )
