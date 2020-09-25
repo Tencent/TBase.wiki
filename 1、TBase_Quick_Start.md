@@ -135,7 +135,6 @@ TBase采用分布式集群架构（如下图）， 该架构分布式为无共�
 	
 	#---- Coordinators -------
 	coordMasterDir=/data/tbase/data/coord
-	coordMasterDir=/data/tbase/data/coord
 	coordArchLogDir=/data/tbase/data/coord_archlog
 	
 	coordNames=(cn001 cn002 )
