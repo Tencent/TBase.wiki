@@ -6,6 +6,7 @@ New features brought by this upgrade:
 
 ## 2、Memory usage optimization:
          1）Provides a detailed query view of session memory usage
+         ![session_memory_usage](images/v.2.2.0_ session_memory_usage.png)
 
          2）Automatically release idle connections with excessive memory, reducing the memory usage of all idle connections by about 90%;
          3）Support Relcache LRU replacement, which reduces the memory usage in the session by about 55%;  
