@@ -1,3 +1,4 @@
+
 New features brought by this upgrade:
 # 1、Executor/optimizer optimization:
          1）Optimize sub-queries into related query. After optimization, statements can be pushed down to the DN computing node for processing, and the performance of some statements can be improved by hundreds of times;
